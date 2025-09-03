@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<!-- saved from url=(0123)https://thekiranacademy-recordings.nyc3.digitaloceanspaces.com/attachments/session/2574/1756798460_cc4714766056d4d3b025.txt -->
+<html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+  
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>React Components &amp; Props - Problem Statements</title>
+  <link href="./React Components &amp; Props - Problem Statements_files/bootstrap.min.css" rel="stylesheet">
+  <style>
+    body {
+      background-color: #f9fafb;
+      padding: 20px;
+    }
+    .card {
+      margin-bottom: 20px;
+    }
+    .formula {
+      background: #f1f1f1;
+      padding: 10px;
+      border-radius: 5px;
+      font-family: monospace;
+    }
+    pre {
+      background: #272822;
+      color: #f8f8f2;
+      padding: 10px;
+      border-radius: 5px;
+      overflow-x: auto;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1 class="mb-4 text-center">React Components &amp; Props - Problem Statements</h1>
+
+    <!-- Problem 1 -->
+    <div class="card">
+      <div class="card-body">
+        <h5 class="card-title">1. User Profile Card</h5>
+        <p><strong>Problem:</strong> Create a reusable <code>UserCard</code> component that receives user details as props and displays them (name, email, role).</p>
+        <p><strong>Props / Sample Data:</strong></p>
+        <pre>{
+  "name": "Rohit Mehta",
+  "email": "rohit.mehta@example.com",
+  "role": "Admin"
+}</pre>
+      </div>
+    </div>
+
+    <!-- Problem 2 -->
+    <div class="card">
+      <div class="card-body">
+        <h5 class="card-title">2. Product Info</h5>
+        <p><strong>Problem:</strong> Create a <code>Product</code> component that accepts product details as props and displays product name, price, and availability status.</p>
+        <p><strong>Props / Sample Data:</strong></p>
+        <pre>{
+  "productName": "Bluetooth Headphones",
+  "price": 2499,
+  "inStock": true
+}</pre>
+      </div>
+    </div>
+
+    <!-- Problem 3 -->
+    <div class="card">
+      <div class="card-body">
+        <h5 class="card-title">3. Greeting Component</h5>
+        <p><strong>Problem:</strong> Create a <code>Greeting</code> component that accepts a <code>name</code> prop and displays a personalized message.</p>
+        <p><strong>Props / Sample Data:</strong></p>
+        <pre>{
+  "name": "Sneha"
+}</pre>
+      </div>
+    </div>
+
+    <!-- Problem 4 -->
+    <div class="card">
+      <div class="card-body">
+        <h5 class="card-title">4. Blog Post Component</h5>
+        <p><strong>Problem:</strong> Create a <code>Post</code> component that takes title, author, and content as props and displays them in a styled card format.</p>
+        <p><strong>Props / Sample Data:</strong></p>
+        <pre>{
+  "title": "Getting Started with React",
+  "author": "Kunal Verma",
+  "content": "React is a JavaScript library for building user interfaces..."
+}</pre>
+      </div>
+    </div>
+
+    <!-- Problem 5 -->
+    <div class="card">
+      <div class="card-body">
+        <h5 class="card-title">5. Student Marks Component</h5>
+        <p><strong>Problem:</strong> Create a <code>Student</code> component that takes name, roll number, and marks as props and displays pass/fail (pass if marks ≥ 40).</p>
+        <p><strong>Props / Sample Data:</strong></p>
+        <pre>{
+  "name": "Aditi Sharma",
+  "rollNo": "STU102",
+  "marks": 35
+}</pre>
+      </div>
+    </div>
+
+    <!-- Problem 6 -->
+    <div class="card">
+      <div class="card-body">
+        <h5 class="card-title">6. Employee Salary Component</h5>
+        <p><strong>Problem:</strong> Create an <code>Employee</code> component that takes employee name, department, and salary as props. Display salary with ₹ symbol.</p>
+        <p><strong>Props / Sample Data:</strong></p>
+        <pre>{
+  "name": "Rajesh Kumar",
+  "department": "Finance",
+  "salary": 55000
+}</pre>
+      </div>
+    </div>
+
+    <!-- Problem 7 -->
+    <div class="card">
+      <div class="card-body">
+        <h5 class="card-title">7. Movie Component with Nested Props</h5>
+        <p><strong>Problem:</strong> Create a <code>Movie</code> component that receives movie title and a nested object for director (name + age) as props. Display both.</p>
+        <p><strong>Props / Sample Data:</strong></p>
+        <pre>{
+  "title": "3 Idiots",
+  "director": {
+    "name": "Rajkumar Hirani",
+    "age": 60
+  }
+}</pre>
+      </div>
+    </div>
+
+    <!-- Problem 8 -->
+    <div class="card">
+      <div class="card-body">
+        <h5 class="card-title">8. Shopping Cart Item Component</h5>
+        <p><strong>Problem:</strong> Create a <code>CartItem</code> component that accepts product name, quantity, and price. Calculate total cost using props.</p>
+        <p><strong>Formula:</strong></p>
+        <div class="formula">Total = quantity × price</div>
+        <p><strong>Props / Sample Data:</strong></p>
+        <pre>{
+  "item": "Laptop",
+  "quantity": 2,
+  "price": 45000
+}</pre>
+      </div>
+    </div>
+
+    <!-- Problem 9 -->
+    <div class="card">
+      <div class="card-body">
+        <h5 class="card-title">9. Course Component with Array Props</h5>
+        <p><strong>Problem:</strong> Create a <code>Course</code> component that accepts course name and an array of modules as props. Display the course name and list of modules.</p>
+        <p><strong>Props / Sample Data:</strong></p>
+        <pre>{
+  "courseName": "Full Stack Development",
+  "modules": ["HTML", "CSS", "JavaScript", "React", "Node.js"]
+}</pre>
+      </div>
+    </div>
+
+    <!-- Problem 10 -->
+    <div class="card">
+      <div class="card-body">
+        <h5 class="card-title">10. Weather Report Component</h5>
+        <p><strong>Problem:</strong> Create a <code>Weather</code> component that takes city, temperature in Celsius, and condition (Sunny/Cloudy) as props. Convert Celsius to Fahrenheit using props.</p>
+        <p><strong>Formula:</strong></p>
+        <div class="formula">Fahrenheit = (Celsius × 9/5) + 32</div>
+        <p><strong>Props / Sample Data:</strong></p>
+        <pre>{
+  "city": "Delhi",
+  "temperatureC": 28,
+  "condition": "Sunny"
+}</pre>
+      </div>
+    </div>
+
+  </div>
+
+
+</body></html>
